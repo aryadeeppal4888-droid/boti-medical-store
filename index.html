@@ -1,0 +1,13 @@
+
+function searchMedicine() {
+let input = document.getElementById("searchBox").value.toLowerCase();
+let items = document.querySelectorAll("#medicineList li");
+
+items.forEach(item => {
+if(item.textContent.toLowerCase().includes(input)){
+item.style.display="block";
+}else{
+item.style.display="none";
+}
+});
+}
